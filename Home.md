@@ -1,7 +1,7 @@
 Welcome to the Linux-Sticky-bit wiki!
 
 ***
-Linux Sticky Bit Concept Explained with Examples
+**Linux Sticky Bit Concept Explained with Examples**
 
 ***
 Think of a scenario where you create a Linux directory that can be used by all the users of the Linux system for creating files. Users can create, delete or rename files according to their convenience in this directory. For all those who think that why would such a directory be created? There exists, for example, /tmp directory in the Linux system that can be used by different Linux users to create temporary files.
